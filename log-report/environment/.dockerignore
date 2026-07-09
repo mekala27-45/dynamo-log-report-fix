@@ -1,0 +1,6 @@
+# Keep the build context minimal: only the Dockerfile and access.log belong in
+# the image. The leaked reference (solution_hint.py) has been removed; this is a
+# second guard so it can never be copied back in.
+solution_hint.py
+__pycache__/
+*.pyc
