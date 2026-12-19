@@ -40,6 +40,9 @@ Built and run with Docker (the pinned base image, pytest baked in):
 - nop: reward 0 (no report produced)
 - bugged solver (off-by-one request count): reward 0 (only the count test fails)
 
+`scripts/calibrate.sh` repeats these three runs with plain Docker, no Harbor
+needed, and CI runs it on every push.
+
 ## Layout
 
     log-report/
